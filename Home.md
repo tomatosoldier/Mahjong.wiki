@@ -16,8 +16,9 @@ There aren't actually any opponents in this mode, but a game will be simulated f
 There will be no way for a player to lose in practice mode, at worse it will be a draw.
 
 Future goals including:
--implementing game ai
--polish up the interface
--add multiplayer support
--add cross platform support
+
+* implementing game ai
+* polish up the interface
+* add multiplayer support
+* add cross platform support
 
